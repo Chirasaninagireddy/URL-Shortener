@@ -62,37 +62,37 @@ users to convert long URLs into short, shareable links and track usage.
 
  git clone https://github.com/Chirasaninagireddy/URL-Shortener.git
 
-cd url_shortener
+  cd url_shortener
 
 ## 2. Create Virtual Environment
 
-python -m venv venv
+   python -m venv venv
 
 ## 3. Activate Virtual Environment
 
 On Windows:
 
-venv\Scripts\activate
+  venv\Scripts\activate
 
 On Mac:
 
-source venv/bin/activate
+  source venv/bin/activate
 
 ## 4. Install Dependencies
 
-pip install flask flask-sqlalchemy validators
+  pip install flask flask-sqlalchemy validators
 
 ## 5. Run the Application
 
-python app.py
+ python app.py
 
 Flask apps typically run on:
 
-http://127.0.0.1:5000/
+ http://127.0.0.1:5000/
 
 ## 6. Open in Browser
 
-http://127.0.0.1:5000/
+ http://127.0.0.1:5000/
 
 # Database Setup
 
@@ -128,7 +128,7 @@ Request Body:
 
 Response:
 
-"short_url": "http://127.0.0.1:5000/MxpyX5"
+ "short_url": "http://127.0.0.1:5000/MxpyX5"
 ## 2. Redirect
 GEt/url
 [
