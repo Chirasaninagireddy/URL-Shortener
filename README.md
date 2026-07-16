@@ -60,7 +60,7 @@ users to convert long URLs into short, shareable links and track usage.
 
 ## 1. Clone the repository
 
-git clone <your-repo-link>
+ git clone https://github.com/Chirasaninagireddy/URL-Shortener.git
 
 cd url_shortener
 
